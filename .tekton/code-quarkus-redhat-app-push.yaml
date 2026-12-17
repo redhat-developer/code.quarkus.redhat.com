@@ -148,7 +148,7 @@ spec:
         - name: name
           value: init
         - name: bundle
-          value: quay.io/konflux-ci/tekton-catalog/task-init:0.4.4@sha256:afdfe20be5a7ac3e4e1f621e91944306518921c7bbd74fc5a0699950816369a2
+          value: quay.io/konflux-ci/tekton-catalog/task-init:0.4.4@sha256:1037ff844838aacfde4095cee1d1c87ebe77509d921e29d655503dd31e8945e1
         - name: kind
           value: task
         resolver: bundles
@@ -268,7 +268,7 @@ spec:
         - name: name
           value: build-image-index
         - name: bundle
-          value: quay.io/konflux-ci/tekton-catalog/task-build-image-index:0.4.1@sha256:1aee73c21f47c9ae0554c97415ec97f200eb195f8aa33b32e83dee4a439e72d3
+          value: quay.io/konflux-ci/tekton-catalog/task-build-image-index:0.4.1@sha256:d097cc3e097f2f0d5c45bc7b5a353900b52f6406b20c013c4c6c73c2ea560548
         - name: kind
           value: task
         resolver: bundles
@@ -285,7 +285,7 @@ spec:
         - name: name
           value: source-build
         - name: bundle
-          value: quay.io/konflux-ci/tekton-catalog/task-source-build:0.4.1@sha256:d4725c42dd0b0decb55d7cc73d555c007586d01191a28fc9a4e10b66e9a2d761
+          value: quay.io/konflux-ci/tekton-catalog/task-source-build:0.5.0@sha256:46b2243d87dc027d50721785dcc51babbe74c054e1d58f35f0fa141377d40eaa
         - name: kind
           value: task
         resolver: bundles
@@ -480,7 +480,7 @@ spec:
         - name: name
           value: apply-tags
         - name: bundle
-          value: quay.io/konflux-ci/tekton-catalog/task-apply-tags:0.4.0@sha256:189dc3fde4721eccc6c83e23781b73733ca60304f4df0d84c8f6996a70f5bbc6
+          value: quay.io/konflux-ci/tekton-catalog/task-apply-tags:0.4.0@sha256:840127b0855419bca51f1c2f85ecd271de86013e8dcf15e8c3d3b336e5ac10af
         - name: kind
           value: task
         resolver: bundles
@@ -539,7 +539,7 @@ spec:
         - name: name
           value: sast-crypto-scan
         - name: bundle
-          value: quay.io/konflux-ci/tekton-catalog/task-sast-crypto-scan:0.4.0@sha256:f1a4b24123297558d9330fa857f0bc6d15023fd3f5287d6de882cefbbcae4ac6
+          value: quay.io/konflux-ci/tekton-catalog/task-sast-crypto-scan:0.4.0@sha256:1a2254275d6d0d1f0e92b3c091577b9716b4093defa404be3098a0955c08e967
       params:
       - name: image-digest
         value: $(tasks.build-image-index.results.IMAGE_DIGEST)
