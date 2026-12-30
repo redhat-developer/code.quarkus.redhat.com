@@ -26,7 +26,7 @@ jobs:
         # Uses sha for added security since tags can be updated
         uses: joschi/setup-jdk@1818212fcdf7eea4e09a6eb156c536640bf7b52f
         with:
-          java-version: openjdk21
+          java-version: openjdk25
       - name: Cache Maven Repository
         id: cache-maven
         uses: actions/cache@v6
